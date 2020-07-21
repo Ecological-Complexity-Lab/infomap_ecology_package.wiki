@@ -1,0 +1,1 @@
+[Details on Infomap arguments and input](https://www.mapequation.org/code.html)
